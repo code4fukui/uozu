@@ -1,20 +1,21 @@
 # uozu
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-https://code4fukui.github.io/uozu/elementary-uozu.html
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Features
-- Displays data about the number of elementary school students and classrooms in Uozu, Japan.
-- Visualizes the data using 3D boxes in an A-Frame scene.
+**Live demo**: https://code4fukui.github.io/uozu/elementary-uozu.html/
 
-## Requirements
-This project requires the A-Frame JavaScript library to be included in the HTML file.
+## Technology Stack
 
-## Usage
-To run the project, open the `elementary-uozu.html` file in a web browser.
 
-## Data / API
-The project uses data from a CSV file hosted at `https://code4fukui.github.io/uozu/elementary-uozu.csv`.
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/uozu/elementary-uozu.html/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
